@@ -1,5 +1,3 @@
-
-
 const cat = {
   tvAndAudio: "tvAndAudio",
   tvBox: "tvBox",
@@ -18,7 +16,7 @@ export const categories = [
   {
     _id: 1001,
     name: "TV & Audio",
-    image: '../public/images/tv.jpg',
+    image: "https://homedecorbliss.com/wp-content/uploads/2022/04/A-wide-screen-TV-with-wooden-speakers.jpg",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore.",
     _base: "tvAndAudio",
@@ -26,7 +24,7 @@ export const categories = [
   {
     _id: 1002,
     name: "TV Box",
-    image: '../public/images/tv audio.jpg',
+    image: "https://m.media-amazon.com/images/I/61+nTlAMvDL._AC_SL1500_.jpg",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore.",
     _base: "tvBox",
@@ -34,7 +32,7 @@ export const categories = [
   {
     _id: 1003,
     name: "Power Tools",
-    image: '../public/images/powertool.jpg',
+    image: "https://tse1.mm.bing.net/th/id/OIP.wW20Vi5L2pPn9pcvSYwT8AHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore.",
     _base: "powerTools",
@@ -42,7 +40,7 @@ export const categories = [
   {
     _id: 1004,
     name: "Headphones",
-    image: '../public/images/headphone.jpg',
+    image: "https://cdn.pixabay.com/photo/2023/05/27/08/20/headphones-8021022_1280.jpg",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore.",
     _base: "headphones",
@@ -50,7 +48,7 @@ export const categories = [
   {
     _id: 1005,
     name: "Cell Phones",
-    image: '../public/images/cellPhone.png',
+    image: "https://startuppakistan.com.pk/wp-content/uploads/2023/05/1600x960_1289668-mobiles-11.png",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore.",
     _base: "cellPhones",
@@ -58,7 +56,7 @@ export const categories = [
   {
     _id: 1006,
     name: "Smart Watches",
-    image: '../public/images/smartWatch.jpg',
+    image: "https://th.bing.com/th/id/OIP.Rm1EhVRgl-orrh87sYJK3AHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore.",
     _base: "smartWatches",
@@ -66,7 +64,7 @@ export const categories = [
   {
     _id: 1007,
     name: "Game & Video",
-    image: '../public/images/vedioGame.jpg',
+    image: "https://media.istockphoto.com/id/1513524265/photo/video-game-controller-gaming-concept.jpg?s=612x612&w=0&k=20&c=XnxgnpbZAIeGniICmb21Kd5piL6tR_rE6Tb6T4gxl2I=",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore.",
     _base: "gameAndVideo",
@@ -74,7 +72,7 @@ export const categories = [
   {
     _id: 1008,
     name: "Robot Clean",
-    image: '../public/images/robotClean.jpg',
+    image: "https://tse2.mm.bing.net/th/id/OIP.zo5sprqXuUYldBWauFEHBwHaFl?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore.",
     _base: "robotClean",
@@ -82,7 +80,7 @@ export const categories = [
   {
     _id: 1009,
     name: "Sport Watches",
-    image: '../public/images/sportWatch.webp',
+    image: "https://th.bing.com/th/id/OIP.SWFHFxhPOzGBVlz0RuI92QHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore.",
     _base: "sportWatches",
@@ -90,7 +88,7 @@ export const categories = [
   {
     _id: 1010,
     name: "Tablets",
-    image: '../public/images/tablet.webp',
+    image: "https://tse2.mm.bing.net/th/id/OIP.QKRFm_Q4U7eC7S5ML0HYigHaFB?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore.",
     _base: "tablets",
@@ -98,7 +96,7 @@ export const categories = [
   {
     _id: 1011,
     name: "Computers & Laptop",
-    image: '../public/images/laptop.jpg',
+    image: "https://images.pexels.com/photos/13617745/pexels-photo-13617745.jpeg?auto=compress&cs=tinysrgb&h=627&fit=crop&w=1200",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore.",
     _base: "computersAndLaptop",
@@ -106,7 +104,7 @@ export const categories = [
   {
     _id: 1012,
     name: "Cameras & Photos",
-    image: "http://localhost:8000/images/camera.webp",
+    image: "https://tse2.mm.bing.net/th/id/OIP.yTLK9mA2-AH3ixd96kbZ4AHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore.",
     _base: "camerasAndPhotos",
@@ -119,7 +117,7 @@ export const highlightsProducts = [
     name: "New Deals at Best Prices",
     title: "From $40.00",
     buttonTitle: "Browse Deals",
-    image: "https://i.ibb.co/G951N5B/highlights-One.webp",
+    image: "https://images.pexels.com/photos/19652337/pexels-photo-19652337.jpeg?_gl=1*1rx9t98*_ga*NDgyMDEyNTg4LjE3NjU4MjE0ODk.*_ga_8JE65Q40S6*czE3ODUxMzQwNzQkbzkkZzEkdDE3ODUxMzQ3NjckajE2JGwwJGgw",
     _base: "/product",
     color: "#000000",
   },
@@ -128,7 +126,7 @@ export const highlightsProducts = [
     name: "Colorful Redmi  Note 6 Pro",
     title: "From $40.00",
     buttonTitle: "Shop Cellphone",
-    image: "https://i.ibb.co/bLRNKGq/highlights-Two.webp",
+    image: "https://cellphones.com.vn/sforum/wp-content/uploads/2018/08/Redmi-Note-5-China-Red-Color.jpg",
     _base: "/category/cellPhones",
     color: "#ffffff",
   },
@@ -137,7 +135,7 @@ export const highlightsProducts = [
     name: "1000 mAh Power Bank",
     title: "From $40.00",
     buttonTitle: "Shop Now",
-    image: "https://i.ibb.co/svWYstT/highlights-Three.webp",
+    image: "https://static.vecteezy.com/system/resources/previews/011/039/304/large_2x/bluetooth-headphones-on-black-leather-background-free-photo.jpg",
     _base: "/product",
     color: "#ffffff",
   },
@@ -175,11 +173,11 @@ export const products = [
     _id: 2001,
     name: "Divoom Tivoo Portable Bluetooth Speaker Smart Clock Alarm Pixel Art DIY By App LED Light Sign In Decoration Unique Gift",
     images: [
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://images.pexels.com/photos/38639942/pexels-photo-38639942.jpeg?_gl=1*19kazpu*_ga*NDgyMDEyNTg4LjE3NjU4MjE0ODk.*_ga_8JE65Q40S6*czE3ODUxMzQwNzQkbzkkZzEkdDE3ODUxMzQ1NzIkajUyJGwwJGgw",
+      "https://images.pexels.com/photos/1714206/pexels-photo-1714206.jpeg?_gl=1*14vpky*_ga*NDgyMDEyNTg4LjE3NjU4MjE0ODk.*_ga_8JE65Q40S6*czE3ODUxMzQwNzQkbzkkZzEkdDE3ODUxMzQ2NDIkajYwJGwwJGgw",
+      "https://images.pexels.com/photos/2651794/pexels-photo-2651794.jpeg?_gl=1*1kyzfpg*_ga*NDgyMDEyNTg4LjE3NjU4MjE0ODk.*_ga_8JE65Q40S6*czE3ODUxMzQwNzQkbzkkZzEkdDE3ODUxMzQ2NzUkajI3JGwwJGgw",
+      "https://images.pexels.com/photos/191877/pexels-photo-191877.jpeg?_gl=1*qsd172*_ga*NDgyMDEyNTg4LjE3NjU4MjE0ODk.*_ga_8JE65Q40S6*czE3ODUxMzQwNzQkbzkkZzEkdDE3ODUxMzQ3MjMkajYwJGwwJGgw",
+      "https://images.pexels.com/photos/19652337/pexels-photo-19652337.jpeg?_gl=1*1rx9t98*_ga*NDgyMDEyNTg4LjE3NjU4MjE0ODk.*_ga_8JE65Q40S6*czE3ODUxMzQwNzQkbzkkZzEkdDE3ODUxMzQ3NjckajE2JGwwJGgw",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -200,11 +198,11 @@ export const products = [
     _id: 2002,
     name: "Xiaomi Mi Watch Lite GPS Bluetooth 5.1 Smart Watch Sports Fitness Heart Rate Monitor 1.4 Inch TFTLCD Screen 5 ATM Waterproof Mi Band",
     images: [
-      "https://i.ibb.co/2tCN9cy/watch-Three.jpg",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://img.magnific.com/premium-photo/3d-customizable-closeup-black-smartwatch-smart-watch-display-white-background-photos_524159-5385.jpg",
+      "https://pokharamobilestore.com/wp-content/uploads/2023/05/i8-Pro-Max-Black-Q.jpg",
+      "https://5.imimg.com/data5/HZ/ZC/ME/SELLER-13502286/black-a1-smart-watch-500x500.jpg",
+      "https://p.globalsources.com/IMAGES/PDT/BIG/277/B1182729277.jpg",
+      "https://s3.envato.com/files/266920445/3.jpg",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -225,11 +223,11 @@ export const products = [
     _id: 2003,
     name: "Fitness M3 Color Screen Smart Sport Bracelet Activity Running Tracker Heart Rate For Children Men Women Watch For IOS Android",
     images: [
-      "https://i.ibb.co/NrG9wxw/sport-Watch.jpg",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://cdn.thewirecutter.com/wp-content/media/2023/10/gpsrunningwatches-2048px-03530.jpg",
+      "https://static1.pocketlintimages.com/wordpress/wp-content/uploads/2023/09/suuntovertical.jpg",
+      "https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1711653278-suunto-race-titanium-amethyst-smartwatch-fitness-tracker-6605c170ca614.jpg?crop=1xw:1xh;center,top&resize=980:*",
+      "https://cdn.strapsco.com/wp-content/uploads/2021/01/su.r28.12-Main-Orange-StrapsCo-Perforated-Silicone-Rubber-Watch-Band-Strap-for-Suunto-9-300x300.jpg",
+      "https://tse4.mm.bing.net/th/id/OIP.YYv3MpoSjvYpvq5Z11tfGwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -250,11 +248,11 @@ export const products = [
     _id: 2004,
     name: "SJ8 Air 1290P 4K 60fps Action Camera WIFI Remote Control Waterproof Sports DV FPV Camera",
     images: [
-      "https://i.ibb.co/bQ59C0n/wifi-Camera.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://images.ctfassets.net/bht415zek091/4BhYJXczm9jYVJRdMnR85/0a70c8727dec4a55bea577e1c1fd69aa/Compacts-2.jpg",
+      "https://tse2.mm.bing.net/th/id/OIP.CnOEbKxOCZssmZHzhJpK5AHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://images.ctfassets.net/bht415zek091/67zZohB4vl7wxqFwBp6SiR/45d26e169850fa66d4c7aa27174bc473/Best-Beginner-Cameras-Web-05.jpg",
+      "https://cdn.mos.cms.futurecdn.net/VNZWnkuTKTNz3XAcVyztm-970-80.jpg",
+      "https://tse4.mm.bing.net/th/id/OIP.piImDD5O0FHPOXV9vRrqTQHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -275,11 +273,11 @@ export const products = [
     _id: 2005,
     name: "Redmi Xiaoai Speaker Play 2.4GHz 1.75 Inch Voice Remote Control Music Player Bluetooth 4.2 Mi Speaker For Android Iphone",
     images: [
-      "https://i.ibb.co/tqYyH3G/speaker.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://avalnews.com/wp-content/uploads/2025/12/Redmi-Bluetooth-Speaker-2-1024x664-1.webp",
+      "https://images.ctfassets.net/8cd2csgvqd3m/5qh9VyBpLkG0PNJX5GPDBD/721b5daea55409f9acfd80a567ecb2d7/The_Gift_of_Music_2023_BS_A1_Digital_EN_1920x1920_Clean_0244.png?q=90&w=3840&fit=fill&fm=webp",
+      "https://blog.plazavea.com.pe/wp-content/uploads/2023/11/Parlantes-Bang-Olufsen.jpg",
+      "https://tse4.mm.bing.net/th/id/OIP.fZdE14toBmiwmK_mxFRGMAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse4.mm.bing.net/th/id/OIP.FUD7Y-VldpOkPbH97zI5DwHaIh?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -300,11 +298,11 @@ export const products = [
     _id: 2006,
     name: "Xiaomi Mi Watch Lite GPS Bluetooth 5.1 Smart Watch Sports Fitness Heart Rate Monitor 1.4 Inch TFTLCD Screen 5 ATM Waterproof Mi Band",
     images: [
-      "https://i.ibb.co/1TJp88p/smart-Watch.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://www.tech-store.tn/wp-content/uploads/2022/10/foto_add-167853-768x768.jpg",
+      "https://tse1.mm.bing.net/th/id/OIP._7q9Phff5XeDva9ppP8QOQHaJj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse3.mm.bing.net/th/id/OIP.LgkXnWD-rr7FZRjFJImNJgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse3.mm.bing.net/th/id/OIP.O3fr_YSrnRbY5hgUdZILcgAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse1.mm.bing.net/th/id/OIP.iBGqo7OP118h39LFCyMlrwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -325,11 +323,11 @@ export const products = [
     _id: 2007,
     name: "Kinganda BT513 Foldable Bluetooth Headphones With Mic",
     images: [
-      "https://i.ibb.co/qs8yhPB/headphone.jpg",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://tse3.mm.bing.net/th/id/OIP.EvsApS1QCDICfjoB9UgFawHaE7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://media.istockphoto.com/id/1135186857/photo/wireless-headphone-with-modern-design-3d-illustration.jpg?s=612x612&w=0&k=20&c=nzdWqmN56bXbjauiYnDcuJfQz9b-CIUE6U78Z9o-XPc=",
+      "https://img.magnific.com/premium-photo/headphone-image_862462-1944.jpg",
+      "https://th.bing.com/th/id/OIP.mWiT657WMggW1mOUqYBPHwHaE_?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse1.mm.bing.net/th/id/OIP.cbjsM8voujM01kEELZsYoQHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -350,11 +348,11 @@ export const products = [
     _id: 2008,
     name: "New Product Form Lapbook Light Handlift Business Office Game Ben EDP 13.5 In – Black China",
     images: [
-      "https://i.ibb.co/RCHWqkS/laptop.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://img.magnific.com/premium-photo/depiction-laptop_931878-304844.jpg",
+      "https://tse4.mm.bing.net/th/id/OIP.1sDAaWj_Plq3ryJE_qI-bAHaE8?r=0&w=950&h=635&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://media.sketchfab.com/models/7ba833763fbe48f8be61097a56feb484/thumbnails/90f95fef1335490589d2cf68e61079a3/747bf075585a4255b345e7c1d385c660.jpeg",
+      "https://cdna.artstation.com/p/assets/images/images/058/612/812/large/mohamed-amine-sassi-macbook-pro-16-silver-3.jpg?1674573543",
+      "https://img.magnific.com/premium-photo/laptop-table-with-pictures-mountains-3d-illustration_934652-13874.jpg",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -375,11 +373,11 @@ export const products = [
     _id: 2009,
     name: "VIOMI V2 Pro LDS Sensor 2 In 1 Sweeping Mopping Robot Wet And Dry Vacuum Cleaner 2100Pa Strong Suction Self-Charging",
     images: [
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://th.bing.com/th/id/R.796f16de92fb510b1a3605d9e1b34954?rik=8YCbKh00g2nF%2bA&riu=http%3a%2f%2fadiyprojects.com%2fwp-content%2fuploads%2f2019%2f02%2fCanister-Vacuum-Cleaners.jpg&ehk=EVd4WBLlmtAMUAx8qbvFKmVkxBs0%2b4gowvRy8wgRT30%3d&risl=&pid=ImgRaw&r=0",
+      "https://vario.am/wp-content/uploads/2023/12/samsung-vc18m21a0sbev-1-1.jpg",
+      "https://th.bing.com/th/id/OIP.VO4shi1lCObKE5ekV0uOOwHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse4.mm.bing.net/th/id/OIP.DwMVzq7fiteizRDaZWQV5wHaHl?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://5.imimg.com/data5/SELLER/Default/2022/1/PD/JK/XV/130984032/manual-sweeper-1000x1000.jpg",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -400,11 +398,11 @@ export const products = [
     _id: 2010,
     name: "Global Version Redmi Note 9 Pro 6GB RAM 64GB ROM Smartphone Mobile Phone",
     images: [
-      "https://i.ibb.co/sK9yYnY/phone.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://cdn.mos.cms.futurecdn.net/zooScqy6uGZbNAUjUGctjg.jpg",
+      "https://tse4.mm.bing.net/th/id/OIP.wuD6AwHZh1ZF9vaZRe7BeAHaGT?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse3.mm.bing.net/th/id/OIP.Y9MtJVZgVTqJES-syL2p5gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://5.imimg.com/data5/SELLER/Default/2024/2/382962064/QA/RK/YH/13865150/whatsapp-image-2024-02-03-at-11-25-53-am-1-1000x1000.jpeg",
+      "https://www.androidauthority.com/wp-content/uploads/2021/03/Redmi-Note-10-Pro-background-1280w-720h.jpg",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -425,11 +423,11 @@ export const products = [
     _id: 2011,
     name: "DIDSeth Pan Tilt Security Light Camera Full HD 1080P Wireless Wi-Fi IP Camera Home Dome Surveillance Cameras",
     images: [
-      "https://i.ibb.co/SX8wF1V/camera.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://tse2.mm.bing.net/th/id/OIP.v_LrMjlTmEOz5xaI6DGE2AHaF-?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://d2cdo4blch85n8.cloudfront.net/wp-content/uploads/2017/05/Reolink-Argus-Wire-free-Home-Security-Camera-Featured-image-768x480.jpg",
+      "https://tse3.mm.bing.net/th/id/OIP.nQ5Ra1ERmf0tyCQXcOQSnQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://hnau.imgix.net/media/catalog/product/a/r/arlo_essential_outdoor_camera_2nd_generation_vmc2050_vmc3050_night_2.jpg?auto=compress&auto=format&fill-color=FFFFFF&fit=fill&fill=solid&w=496&h=279",
+      "https://cdn.prod.website-files.com/64c8999b304510c196037083/66d23c169185eaeb048c8887_img_2.webp",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -450,11 +448,11 @@ export const products = [
     _id: 2012,
     name: "Electric Hot Melt Glue Gun Cordless Repair DIY Tool Heating Mini Glue Gun With Glue Sticks",
     images: [
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://www.gosupps.com/media/catalog/product/cache/25/image/1500x/040ec09b1e35df139433887a97daa66f/7/1/71g_NHf6sPL._AC_SL1500_.jpg",
+      "https://tse4.mm.bing.net/th/id/OIP.m0ByQJsW2m8pe7tMzO-u4QHaE8?r=0&w=3071&h=2049&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse2.mm.bing.net/th/id/OIP.gWGryLEPiMSbrnngqzjrXgHaHa?r=0&w=720&h=720&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://www.packability.co.uk/app/uploads/nc/data/2018/GX600.jpg",
+      "https://frogbro.com/wp-content/uploads/2023/08/high-power-glue-gun.jpg",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -475,11 +473,11 @@ export const products = [
     _id: 2013,
     name: "MECOOL KH3 Android 10.0 Smart 4K 60fps TV Box – Black 2GB RAM + 16GB ROM",
     images: [
-      "https://i.ibb.co/vqmLWww/tvBox.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://tse4.mm.bing.net/th/id/OIP.LbRg1JblxMu_yoDD3_5v4gHaHa?r=0&w=1000&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://img.gkbcdn.com/s3/p/2020-04-01/MECOOL-KM1-Deluxe-Amlogic-S905X3-4GB-32GB-Android-9-0-TV-BOX-Black-901016-.jpg",
+      "https://www.mecool.com/cdn/shop/files/mecool-km7-se-android-tv-box-01.jpg?v=1710383634&width=1000",
+      "https://tse4.mm.bing.net/th/id/OIP.TvIP-QJPMrZ6JHF_sndOIAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse1.mm.bing.net/th/id/OIP.fKXH0Aw47shGt35kFK9BNQAAAA?r=0&w=359&h=201&rs=1&pid=ImgDetMain&o=7&rm=3",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -500,11 +498,11 @@ export const products = [
     _id: 2014,
     name: "Sony PS4 Controller Bluetooth Vibration Gamepad For Playstation 4 Detroit Wireless Joystick For PS4 Games Consol",
     images: [
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://th.bing.com/th/id/R.8d2398c3483663228cb3a4c92502c7e0?rik=QcLaZQLN%2biilUA&riu=http%3a%2f%2fcdn.shopify.com%2fs%2ffiles%2f1%2f0609%2f6447%2f0944%2fproducts%2fRedShadowSoftTouchPS4-FrontRightView.png%3fv%3d1657551014&ehk=hmugMg1jixP8P7cQOFPSZ8pOz1%2fs8eQOJAOUZcdlWDU%3d&risl=&pid=ImgRaw&r=0",
+      "https://img-new.cgtrader.com/items/2541918/046c8070c3/sony-ps4-controller-playstation-dualshock-4-3d-model-low-poly-obj-fbx-blend-dae.jpg",
+      "https://img.pikbest.com/wp/202405/control-game-3d-render-of-blue-background-with-black-gaming-controller_9856686.jpg!bw700",
+      "https://i5.walmartimages.com/asr/d1697537-8da7-4a29-b37d-2c90bcf2e6fb_2.f614853ee3df4d31cf2f5ea0130e7546.jpeg",
+      "https://i5.walmartimages.com/asr/8a99035b-07e4-47b8-b896-b63e654af74f_2.14fd907615d123877dbcc58574f1296b.jpeg",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -525,11 +523,11 @@ export const products = [
     _id: 2015,
     name: "GSR 120-Li Hand Drill 12V Lithium Drill Household Power Tool Screwdriver With One Battery – GSR120-LI 1Battery",
     images: [
-      "https://i.ibb.co/NxM3M4g/hand-Drill.jpg",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://tse3.mm.bing.net/th/id/OIP.ZeXyqZV7xv9WPP4uKuSABAHaH5?r=0&w=961&h=1024&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse1.mm.bing.net/th/id/OIP.rAwgGO5GloHrTu-C9gRpXQHaHa?r=0&w=600&h=600&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse1.mm.bing.net/th/id/OIP.gFtc69cauyZIAPGe3L9vngHaIJ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://genpumps.com/cdn/shop/files/stanley-stht74981-small-home-tool-kit-for-home-diy-use47-pieces-includes-screwdriver-hammer-wrench-pliers-measurement-tape-knife-magnetic-drivers-tool-box-183325_512x840.jpg?v=1717067027",
+      "https://tse4.mm.bing.net/th/id/OIP.96QLQsgj8lW3SLtpFJdBRwHaHa?r=0&w=500&h=500&rs=1&pid=ImgDetMain&o=7&rm=3",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -550,11 +548,11 @@ export const products = [
     _id: 2016,
     name: "Xiaomi Mi Outdoor Speaker Bluetooth 5.0 IP55 Waterproof Dustproof Portable Wireless Speaker",
     images: [
-      "https://i.ibb.co/PMDZZPY/bluetooth-Speaker.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://tse1.mm.bing.net/th/id/OIP.ezAHMhfdE0HoG6O04rDpRAHaIF?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse1.mm.bing.net/th/id/OIP.8IoRJGkeyw_jF_00OLGpbwHaHa?r=0&w=2000&h=2000&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse2.mm.bing.net/th/id/OIP.EQ5teJuNfjInvXUUiJJrdQHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse3.mm.bing.net/th/id/OIP.4ghNjEz40q6SSJ_NGh2S4AHaHf?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://m.media-amazon.com/images/I/81jfA4dduFL._AC_SL1500_.jpg",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -575,11 +573,11 @@ export const products = [
     _id: 2017,
     name: "Global Version Mi TV Stick Android TV 9.0 Smart 2K HDR 1GB RAM 8GB ROM Bluetooth 4.2 Mini TV Dongle",
     images: [
-      "https://i.ibb.co/GvBj7SV/usb.jpg",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://tse2.mm.bing.net/th/id/OIP.bt5aTyj8wmiOnbwjAw082wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse2.mm.bing.net/th/id/OIP.2_dAxLnlHoYHt8LDEn8TpQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://www.noypigeeks.com/wp-content/uploads/2020/08/Xiaomi-Mi-TV-Stick-NoypiGeeks-5194.jpg",
+      "https://tunisiatech.tn/6914-large_default/xiaomi-mi-tv-stick-eu.jpg",
+      "https://tse1.mm.bing.net/th/id/OIP.ZRzOV4P3KXpoHgEvPz6ymAHaH6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -600,11 +598,11 @@ export const products = [
     _id: 2018,
     name: "Xiaomi Mijia LCD Writing Tablet With Pen 10 13.5inch Digital Drawing Message Graphics Electronic Handwriting Pad With Pen",
     images: [
-      "https://i.ibb.co/fxJkDbC/writing-Tablet.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://img.gkbcdn.com/s3/p/2022-08-17/Xiaomi-Mijia-LCD-Writing-Tablet-Storage-Edition-13-5-Inch-With-Pen-514562-1.jpg",
+      "https://www.ilounge.com/wp-content/uploads/2013/05/20210512-220359.jpg",
+      "https://i0.wp.com/cdnssl.ubergizmo.com/wp-content/uploads/2011/08/Essential-TPE-inline1.jpg",
+      "https://www.ilounge.com/wp-content/uploads/2014/01/20210512-220300-5.jpg",
+      "https://www.ilounge.com/wp-content/uploads/2021/05/2944_6.jpg.webp",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -625,11 +623,11 @@ export const products = [
     _id: 2019,
     name: "New Creative Cloth Art Home Outdoors Bluetooth Sound Box",
     images: [
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://i5.walmartimages.com/seo/Wireless-Bluetooth-Speaker-Aux-Usb-Tf-Fm-Card-Slot-Outdoor-Portable-Stereo-Speaker-Hd-Audio-Enhanced-Bass-Dual-Driver-Handsfree-Calling-Fm-Radio-Spea_1bcf6704-b8ee-41a5-b277-f50c770a600a.b7786297fc59f97843f5bd4300627ca0.jpeg?odnHeight=372&odnWidth=372&odnBg=FFFFFF",
+      "https://i5.walmartimages.com/seo/STONEGO-Portable-Bluetooth-Speaker-Wireless-Stereo-TWS-Speaker-TF-Card-Slot-Long-Battery-Life-High-Quality-Sound-Durable-Design-Indoor-Outdoor-Use_ee518d9c-8e91-4ffd-b826-911dbe7f57e0.46ef2e3d57e70a8d45dda90e73196683.jpeg",
+      "https://i5.walmartimages.com/seo/WQJNWEQ-Sales-Portable-Wireless-Bluetooth-Stereo-SD-Card-FM-Speaker-for-Smartphone-Tablet-Lapt_f032277d-ff11-4900-ba01-6281a5e855c1.42f27be395ba78c7000717f13d1cf5c9.jpeg",
+      "https://m.media-amazon.com/images/I/61HrA6g1zYL._SL1080_.jpg",
+      "https://m.media-amazon.com/images/I/41um6w9FZlL._AC_.jpg",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -650,11 +648,11 @@ export const products = [
     _id: 2020,
     name: "Global Version Redmi Note 9 Pro 6GB RAM 64GB ROM Smartphone Mobile Phone",
     images: [
-      "https://i.ibb.co/WyvSw8N/phoneTwo.jpg",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://cdn.mos.cms.futurecdn.net/SfmPkP5RQa4tqJU4wDKPTZ.jpg",
+      "https://sm.mashable.com/t/mashable_in/photo/default/redmi-phone02_rnuy.320.jpg",
+      "https://tse4.mm.bing.net/th/id/OIP.CrZ7fAhbsuUPMUWMMIRT7gHaE7?r=0&w=1024&h=682&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://5.imimg.com/data5/SELLER/Default/2024/2/382959238/NQ/WM/ND/13865150/refurbished-xiaomi-redmi-note-9-pro-1000x1000.jpeg",
+      "https://images.wired.it/gallery/121490/Big/c1af42b6-7e15-4d8a-bb56-26a3e0c7e5ee.jpg",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -675,11 +673,11 @@ export const products = [
     _id: 2021,
     name: "L21 Bluetooth Earphone Wireless Earbuds 5.0 TWS Headsets Dual Earbuds Bass Sound For Huawei Xiaomi IPhone Samsung Mobile Phones",
     images: [
-      "https://i.ibb.co/vjrLRfV/earbuds.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://i5.walmartimages.com/seo/L21-Pro-Bluetooth-5-0-Earphones-350mAh-Charging-Box-Wireless-Headphone-9D-Stereo-Sports-Earbuds-Headsets-With-Microphone_fb072425-0340-4a15-b84b-5e3ea6cf83fb.c685a21c734ee5abc5a47745c7351384.jpeg",
+      "https://tse3.mm.bing.net/th/id/OIP.Iv0wMWKW9I_8a09TkYx7SwHaHa?r=0&w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse4.mm.bing.net/th/id/OIP.AWzodpRTLNtGQvRw8pEGrwHaHa?r=0&w=1000&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse1.mm.bing.net/th/id/OIP.qm3MJ7wH6xqYV1NzT1dLOAAAAA?r=0&w=474&h=546&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://th.bing.com/th/id/R.7eecb62ac6331f0a4067c7118e33c677?rik=bO8v43OOaG6v5A&riu=http%3a%2f%2f5.imimg.com%2fdata5%2fSELLER%2fDefault%2f2024%2f7%2f435653414%2fBI%2fXH%2fGJ%2f135671061%2f96-1000x1000.jpg&ehk=dBENl0PxHvTh%2fGxbkX4tUHQEiQX6FJjuU6r8qc6F9z0%3d&risl=&pid=ImgRaw&r=0",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -700,11 +698,11 @@ export const products = [
     _id: 2022,
     name: "Roborock S7 Robot Vacuum Cleaner For Home Sonic Mopping Ultrasonic Carpet Clean Alexa Mop Lifting Upgrade For S5 Max",
     images: [
-      "https://i.ibb.co/09ySKVm/vaccum-Cleaner.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://tse3.mm.bing.net/th/id/OIP.ARBRnZESq-DdxFgEl8BPaQHaHn?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://one-suite.jp/wp-content/uploads/2023/07/Roborock-S8-Pro-Ultra_08-1024x1024.png",
+      "https://img.ws.mms.shopee.co.th/cn-11134216-7r98o-lp87xejr3ty41b",
+      "https://tse2.mm.bing.net/th/id/OIP.RbqO4aj03CW2WoNMkNKFVwHaE7?r=0&w=1280&h=853&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://www.electrolux.com.sg/globalassets/bannerweb-gordias-sg-750x730.jpg?width=464",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -725,11 +723,11 @@ export const products = [
     _id: 2023,
     name: "Klipsch R-120SW Powerful Detailed Home Speaker – Unit",
     images: [
-      "https://i.ibb.co/bR9LcZY/home-Speaker.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://klipsch.imgix.net/images/R-121SW-Mobile_Block-1.png?auto=format&crop=focalpoint&domain=klipsch.imgix.net&fit=crop&fp-x=0.5&fp-y=0.5&h=1280&ixlib=php-3.3.1&q=82&w=1280",
+      "https://tse3.mm.bing.net/th/id/OIP.EnxLvpCpITP_RiGcrN5Y2QHaHa?r=0&pid=ImgDet&w=474&h=474&rs=1&o=7&rm=3",
+      "https://tse4.mm.bing.net/th/id/OIP.eRd4tAZXky4aF2GrX-LUWgHaEK?r=0&pid=ImgDet&w=474&h=266&rs=1&o=7&rm=3",
+      "https://tse1.mm.bing.net/th/id/OIP.aqJ_64IWszHDW8iTDc8kmAHaGv?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse3.mm.bing.net/th/id/OIP.oyOmUmPcaNuKZea8o__j6QHaHa?r=0&w=1605&h=1605&rs=1&pid=ImgDetMain&o=7&rm=3",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -750,11 +748,11 @@ export const products = [
     _id: 2024,
     name: "ZY418 Ultra-Thin Sport MP3 MP4 Music Player",
     images: [
-      "https://i.ibb.co/f9GKwRd/mp3-Player.webp",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://tse4.mm.bing.net/th/id/OIP.yIdVw6B1mxHLDRj1olAFTgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://tse4.mm.bing.net/th/id/OIP.C5FbZ3ttDcnOxtTQtiCx0QHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://ae01.alicdn.com/kf/Sd08be73abfd847adb02bdf2a0c2ade5bu/MP3-Player-16GB-Rechargeable-Hi-Fi-Music-Player-Noise-Reduction-Portable-MP3-Audio-Adapter.jpg_Q90.jpg_.webp",
+      "https://m.media-amazon.com/images/I/51sjGvlIaML._AC_SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/41FMPBWYWuL._SL500_.jpg",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
@@ -775,11 +773,11 @@ export const products = [
     _id: 2025,
     name: "Xiaomi Mi Watch Lite GPS Bluetooth 5.1 Smart Watch Sports Fitness Heart Rate Monitor 1.4 Inch TFTLCD Screen 5 ATM Waterproof Mi Band",
     images: [
-      "https://i.ibb.co/9hHGFnT/watchTwo.jpg",
-      "https://i.ibb.co/m6ZN7LX/soundBox.webp",
-      "https://i.ibb.co/wdV3b9q/vaccum.webp",
-      "https://i.ibb.co/tcdSfrr/blueGun.jpg",
-      "https://i.ibb.co/pw0fGmx/gaming-Controller.webp",
+      "https://images.fonearena.com/blog/wp-content/uploads/2020/12/Mi-Watch-Lite.jpg",
+      "https://www.gizmochina.com/wp-content/uploads/2020/12/Xiaomi-Mi-Watch-Lite.jpg",
+      "https://tse3.mm.bing.net/th/id/OIP.qv0-lkI9ZUlqyx6BTCszlgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "https://technave.com/data/files/mall/article/202012101008379646.jpg",
+      "https://portal.motionview.com.bd/ck_upload/redmi_watch_2_lite_1672466080.jpg",
     ],
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis repellendus dolore, facilis iste obcaecati ab nesciunt ducimus quidem molestias aut? Aut vitae error delectus itaque facilis obcaecati nemo dolore cumque. Blanditiis minus corrupti dignissimos, voluptas iusto, eligendi maiores doloremque aliquid mollitia in hic dolores pariatur doloribus dolorum totam. Facilis, dignissimos.",
